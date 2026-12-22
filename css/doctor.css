@@ -1,0 +1,202 @@
+/* File purpose: Doctor portal accent color and doctor-specific components (queue tabs, consultation header, schedule).
+   Shared cards, forms, tables, badges, notifications, profile header, and icon mechanics live in base.css. */
+
+/* Department Accent Color */
+.doctor-portal {
+  --accent: #2448b7;
+  --accent-soft: #eaf0ff;
+  --accent-dark: #1b378f;
+}
+
+/* Doctor-specific status colors: blue pills follow the portal accent */
+.doctor-portal .pill.blue {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+.doctor-portal .avatar {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+/* ==========================================================================
+   Sidebar and stat icons (mechanics in base.css)
+   ========================================================================== */
+.side-nav a[href="doctor_dashboard.html"] { --icon: var(--i-home); }
+.side-nav a[href="doctor_queue.html"] { --icon: var(--i-users); }
+.side-nav a[href="doctor_consultation.html"] { --icon: var(--i-clipboard); }
+.side-nav a[href="doctor_history.html"] { --icon: var(--i-history); }
+.side-nav a[href="doctor_schedule.html"] { --icon: var(--i-calendar); }
+.side-nav a[href="doctor_notifications.html"] { --icon: var(--i-bell); }
+.side-nav a[href="doctor_profile.html"] { --icon: var(--i-user); }
+
+.stats .stat:nth-child(1) { --icon: var(--i-users); }
+.stats .stat:nth-child(2) { --icon: var(--i-clock); }
+.stats .stat:nth-child(3) { --icon: var(--i-calendar); }
+
+main:has(.queue-filters) .stats .stat:nth-child(3) { --icon: var(--i-ticket); }
+
+main:has(.today-row) .stats .stat:nth-child(1) { --icon: var(--i-calendar); }
+main:has(.today-row) .stats .stat:nth-child(3) { --icon: var(--i-pin); }
+
+/* ==========================================================================
+   Dashboard
+   ========================================================================== */
+.doctor-portal .rows .row:first-child .avatar {
+  background: var(--red-soft);
+  color: var(--red-dark);
+}
+
+.doctor-portal .stat strong {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Patient queue
+   ========================================================================== */
+.queue-filters {
+  gap: var(--space-2);
+}
+
+.queue-filters .button {
+  min-height: 40px;
+  padding: 0 var(--space-5);
+  border-color: var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+  color: var(--ink-soft);
+  box-shadow: none;
+}
+
+.queue-filters .button.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.queue-filters .button:not(.primary):hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+.doctor-portal .request-banner {
+  border-left: 4px solid var(--accent);
+}
+
+.table-wrap td .button {
+  min-height: 38px;
+  padding: 0 var(--space-4);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.table-wrap td > strong + br + .badge {
+  margin-top: 6px;
+}
+
+.table-wrap td .badge:not(.urgent):not(.early):not(.squeeze) {
+  background: #eef1f4;
+  color: #4a5563;
+}
+
+/* ==========================================================================
+   Consultation
+   ========================================================================== */
+.patient-banner .person {
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-size: var(--text-lg);
+}
+
+.patient-banner .person .avatar {
+  width: 60px;
+  height: 60px;
+  flex-basis: 60px;
+  font-size: var(--text-lg);
+}
+
+.patient-banner .person .pill {
+  margin-left: auto;
+}
+
+.patient-banner .person small {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.status-actions button {
+  min-width: 150px;
+}
+
+.prescription-box {
+  border-left-width: 4px;
+}
+
+.prescription-box .section-heading {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.prescription-box .section-heading + .form-grid {
+  margin-top: var(--space-5);
+}
+
+.visit-reason {
+  padding: var(--space-4) var(--space-5);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+/* ==========================================================================
+   History and schedule tables
+   ========================================================================== */
+.filter-card .button-row {
+  margin-top: var(--space-5);
+}
+
+.today-row td {
+  background: var(--accent-soft);
+}
+
+.today-row td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+  color: var(--accent-dark);
+  font-weight: 800;
+}
+
+.off-row td {
+  color: var(--muted);
+}
+
+.table-wrap td:first-child {
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
+@media (max-width: 640px) {
+  .queue-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: var(--space-1);
+  }
+
+  .queue-filters .button {
+    flex: 0 0 auto;
+  }
+
+  .patient-banner .person .pill {
+    margin-left: 0;
+  }
+
+  .status-actions button {
+    min-width: 0;
+  }
+
+  .today-row {
+    border-color: var(--accent);
+  }
+}

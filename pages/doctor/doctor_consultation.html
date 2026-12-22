@@ -1,0 +1,160 @@
+<!-- File purpose: Doctor consultation notes and prescription form. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Consultation | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a class="active" href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="doctor_profile.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Consultation</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Information Card -->
+          <section class="card patient-banner">
+            <div class="person">
+              <span class="avatar">AR</span>
+              <span>
+                Ayesha Rahman
+                <br>
+                <small>Token A019 · New visit · Age 32 · Female</small>
+              </span>
+              <span class="pill blue">In consultation</span>
+            </div>
+            <h3 class="status-heading">Update status</h3>
+            <div class="button-row status-actions">
+              <button type="button">Waiting</button>
+              <button class="primary" type="button">In consultation</button>
+              <button class="success" type="button">Completed</button>
+            </div>
+            <h3 class="medical-details-heading">Patient medical details</h3>
+            <div class="info-grid">
+              <div class="info-box">
+                <span>Blood group</span>
+                <strong>B+</strong>
+              </div>
+              <div class="info-box">
+                <span>Allergies</span>
+                <strong>Penicillin</strong>
+              </div>
+              <div class="info-box">
+                <span>Medications</span>
+                <strong>None</strong>
+              </div>
+              <div class="info-box">
+                <span>Conditions</span>
+                <strong>None</strong>
+              </div>
+            </div>
+            <p class="visit-reason">
+              <strong>Reason for visit</strong>
+              <br>
+              <span class="muted">Chest discomfort and shortness of breath since 2 days.</span>
+            </p>
+          </section>
+          <!-- Form Fields & Actions -->
+          <form action="../patient/patient_dashboard.html">
+            <!-- Information Card -->
+            <section class="card prescription-box">
+              <div class="section-heading">
+                <h2>Consultation notes</h2>
+                <span class="pill blue">Shared to patient's medical record</span>
+              </div>
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="diagnosis">Diagnosis / assessment</label>
+                  <textarea id="diagnosis" placeholder="Clinical findings and assessment"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="notes">Consultation notes</label>
+                  <textarea id="notes" placeholder="Symptoms, examination findings, advice and care plan"></textarea>
+                </div>
+                <div class="field">
+                  <label for="followup">Follow-up</label>
+                  <input id="followup" placeholder="e.g. In two weeks">
+                </div>
+                <div class="field">
+                  <label for="patient-view">Patient access</label>
+                  <select id="patient-view">
+                    <option>Show in patient's notes &amp; prescriptions</option>
+                    <option>Keep as internal note</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+            <!-- Information Card -->
+            <section class="card prescription-box">
+              <div class="section-heading">
+                <h2>Prescription</h2>
+                <span class="pill orange">Patient can view after saving</span>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="medicine">Medication</label>
+                  <input id="medicine" placeholder="Medicine name">
+                </div>
+                <div class="field">
+                  <label for="dose">Dose</label>
+                  <input id="dose" placeholder="e.g. 1 tablet">
+                </div>
+                <div class="field">
+                  <label for="frequency">Frequency</label>
+                  <input id="frequency" placeholder="e.g. Twice daily">
+                </div>
+                <div class="field">
+                  <label for="duration">Duration</label>
+                  <input id="duration" placeholder="e.g. 7 days">
+                </div>
+                <div class="field full">
+                  <label for="instructions">Instructions</label>
+                  <textarea id="instructions" placeholder="Additional directions for the patient"></textarea>
+                </div>
+              </div>
+              <div class="button-row form-actions">
+                <button class="primary" type="submit">Save notes &amp; prescription</button>
+                <a class="button success" href="doctor_queue.html">Complete visit</a>
+                <a class="button danger" href="doctor_queue.html">Skip patient</a>
+              </div>
+            </section>
+          </form>
+          <p class="muted">
+            Saved consultation notes and prescriptions appear in the patient's 
+            <a href="../patient/patient_dashboard.html">Doctor's Notes &amp; Prescriptions</a>
+             section.
+          </p>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

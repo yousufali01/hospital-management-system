@@ -1,0 +1,90 @@
+<!-- File purpose: U-Care patient registration form. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171717">
+    <title>Register | U-Care</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/auth.css">
+  </head>
+  <body class="auth-page">
+    <!-- Main Page Content -->
+    <main class="entry-page">
+      <!-- Brand Panel -->
+      <section class="entry-story">
+        <a class="entry-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">U-CARE<small>Your Health, Our Priority</small></span>
+        </a>
+        <div class="entry-copy">
+          <h1>
+            Create your
+            <br>
+            <em>patient account.</em>
+          </h1>
+          <p>Get started with appointments and your health information. Your details stay private and secure.</p>
+          <div class="entry-flow">
+            <div class="entry-step">
+              <b>1</b>
+              <span>Account details</span>
+            </div>
+            <div class="entry-step">
+              <b>2</b>
+              <span>Personal information</span>
+            </div>
+            <div class="entry-step">
+              <b>3</b>
+              <span>Confirm and finish</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Form Panel -->
+      <section class="entry-panel">
+        <div class="entry-card">
+          <h2>Register</h2>
+          <p>Patient account registration. Doctor and staff accounts are managed by the hospital.</p>
+          <!-- Form Fields & Actions -->
+          <form action="pages/patient/patient_dashboard.html">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" autocomplete="name" required placeholder="Your full name">
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <span class="field-hint">We will use this to sign you in.</span>
+            </div>
+            <div class="field">
+              <label for="gender">Gender</label>
+              <select id="gender">
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" type="password" autocomplete="new-password" minlength="8" required placeholder="Minimum 8 characters">
+              <span class="field-hint">Use at least 8 characters.</span>
+            </div>
+            <label class="entry-check">
+              <input type="checkbox" required>
+              <span>I agree to the Terms of Service and Privacy Policy.</span>
+            </label>
+            <button class="button primary" type="submit">Create Patient Account</button>
+          </form>
+          <p class="entry-note">This prototype does not store or submit registration details.</p>
+          <div class="entry-foot">
+            <p>Already have an account? <a href="login.html">Sign in</a></p>
+            <p>Open a portal: <a href="pages/patient/patient_dashboard.html">Patient</a><span aria-hidden="true"> · </span><a href="pages/doctor/doctor_dashboard.html">Doctor</a><span aria-hidden="true"> · </span><a href="pages/admin/admin_dashboard.html">Admin</a></p>
+            <p><a href="index.html">← Back to home</a><span aria-hidden="true"> · </span><a href="live_display.html">Live Token Board</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

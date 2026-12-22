@@ -1,0 +1,75 @@
+<!-- File purpose: Patient appointment token confirmation. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Token | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/patient.css">
+  </head>
+  <body class="patient-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="patient_dashboard.html">U-CARE</a>
+        <span class="portal-tag">PATIENT PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="patient_dashboard.html">Dashboard</a>
+          <a href="patient_find_doctors.html">Find Doctors</a>
+          <a href="patient_my_appointments.html">My Appointments</a>
+          <a class="active" href="queue_tracker.html">Queue Tracker</a>
+          <a href="patient_profile.html">Medical Profile</a>
+          <a href="patient_notifications.html">Notifications</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Token Generated</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Information Card -->
+          <section class="card token-confirmation-card">
+            <span class="pill green">Appointment confirmed</span>
+            <h2 class="confirmation-title">Your queue token is ready</h2>
+            <p class="muted">Keep this token available and follow the live queue status.</p>
+            <div class="queue-number confirmation-number">
+              <small class="muted">TOKEN NUMBER</small>
+              <strong>A024</strong>
+            </div>
+            <div class="info-grid confirmation-details">
+              <div class="info-box">
+                <span>Doctor</span>
+                <strong>Dr. Yousuf Ali</strong>
+              </div>
+              <div class="info-box">
+                <span>Department</span>
+                <strong>Cardiology</strong>
+              </div>
+              <div class="info-box">
+                <span>Room</span>
+                <strong>Chamber 02</strong>
+              </div>
+              <div class="info-box">
+                <span>Estimated wait</span>
+                <strong>25 minutes</strong>
+              </div>
+            </div>
+            <div class="button-row center-actions">
+              <a class="button primary" href="queue_tracker.html">Track my queue</a>
+              <a class="button outline" href="../../live_display.html">Live token board</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

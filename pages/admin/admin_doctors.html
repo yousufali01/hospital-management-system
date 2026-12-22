@@ -1,0 +1,154 @@
+<!-- File purpose: Hospital doctor directory. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Doctors | U-Care Admin</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a href="admin_dashboard.html">Dashboard</a>
+          <a class="active" href="admin_doctors.html">Doctors</a>
+          <a href="admin_specialties.html">Specialties</a>
+          <a href="admin_token_settings.html">Token Settings</a>
+          <a href="admin_emergency.html">Emergency Desk</a>
+          <a href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Doctors</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search doctors" placeholder="Search doctors...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Doctor Directory</h2>
+            <p>Manage hospital doctors, specialties and availability.</p>
+          </section>
+          <!-- Filter Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Find a doctor</h2>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="doctor-search">Doctor name</label>
+                <input id="doctor-search" placeholder="Search by name">
+              </div>
+              <div class="field">
+                <label for="specialty-filter">Specialty</label>
+                <select id="specialty-filter">
+                  <option>All specialties</option>
+                  <option>Cardiology</option>
+                  <option>Pediatrics</option>
+                  <option>Neurology</option>
+                </select>
+              </div>
+            </div>
+            <div class="button-row">
+              <button class="primary" type="button">Apply filters</button>
+              <a class="button outline" href="admin_add_doctor.html">+ Add Doctor</a>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>All doctors</h2>
+              <span class="pill">24 providers</span>
+            </div>
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th>Doctor</th>
+                    <th>Specialty</th>
+                    <th>Experience</th>
+                    <th>Availability</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">YA</span>
+                        <strong>Dr. Yousuf Ali</strong>
+                      </div>
+                    </td>
+                    <td data-label="Specialty">Cardiology</td>
+                    <td data-label="Experience">12 years</td>
+                    <td data-label="Availability">Mon, Wed · 9 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">NK</span>
+                        <strong>Dr. Nadia Karim</strong>
+                      </div>
+                    </td>
+                    <td data-label="Specialty">Pediatrics</td>
+                    <td data-label="Experience">9 years</td>
+                    <td data-label="Availability">Tue, Fri · 10 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">RA</span>
+                        <strong>Dr. Rafiq Ahmed</strong>
+                      </div>
+                    </td>
+                    <td data-label="Specialty">Neurology</td>
+                    <td data-label="Experience">15 years</td>
+                    <td data-label="Availability">Mon, Thu · 2 PM</td>
+                    <td data-label="Status"><span class="pill orange">On leave</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Doctor">
+                      <div class="person">
+                        <span class="avatar">FT</span>
+                        <strong>Dr. Farhan Tasnim</strong>
+                      </div>
+                    </td>
+                    <td data-label="Specialty">Orthopedics</td>
+                    <td data-label="Experience">8 years</td>
+                    <td data-label="Availability">Wed, Sat · 11 AM</td>
+                    <td data-label="Status"><span class="pill green">Active</span></td>
+                    <td data-label="Actions"><a href="admin_add_doctor.html">Edit</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

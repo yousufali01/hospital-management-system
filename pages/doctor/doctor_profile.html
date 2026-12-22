@@ -1,0 +1,106 @@
+<!-- File purpose: Doctor profile. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Profile | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a class="active" href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>My Profile</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Profile Summary -->
+          <section class="card profile-header">
+            <div class="person">
+              <span class="avatar">YA</span>
+              <span>
+                Dr. Yousuf Ali
+                <br>
+                <small>Consultant Cardiologist · UCare Main Hospital</small>
+              </span>
+            </div>
+            <span class="pill blue">Verified</span>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="info-grid profile-info-grid">
+                <div class="info-box">
+                  <span>Specialty</span>
+                  <strong>Cardiology</strong>
+                </div>
+                <div class="info-box">
+                  <span>Experience</span>
+                  <strong>12 years</strong>
+                </div>
+                <div class="info-box">
+                  <span>Consultation</span>
+                  <strong>Chamber 02</strong>
+                </div>
+                <div class="info-box">
+                  <span>Contact</span>
+                  <strong>doctor@ucare.example</strong>
+                </div>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <h2>Professional information</h2>
+            <!-- Form Fields & Actions -->
+            <form action="doctor_profile.html">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="dname">Display name</label>
+                  <input id="dname" value="Dr. Yousuf Ali">
+                </div>
+                <div class="field">
+                  <label for="specialty">Specialty</label>
+                  <input id="specialty" value="Cardiology">
+                </div>
+                <div class="field">
+                  <label for="chamber">Chamber</label>
+                  <input id="chamber" value="Chamber 02">
+                </div>
+                <div class="field">
+                  <label for="contact">Contact email</label>
+                  <input id="contact" type="email" value="doctor@ucare.example">
+                </div>
+              </div>
+              <div class="button-row form-actions">
+                <button class="primary">Save profile</button>
+                <a class="button outline" href="doctor_schedule.html">Manage schedule</a>
+              </div>
+            </form>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

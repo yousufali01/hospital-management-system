@@ -1,0 +1,181 @@
+<!-- File purpose: Hospital reporting and analytics preview. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reports and Analytics | U-Care Admin</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a href="admin_dashboard.html">Dashboard</a>
+          <a href="admin_doctors.html">Doctors</a>
+          <a href="admin_specialties.html">Specialties</a>
+          <a href="admin_token_settings.html">Token Settings</a>
+          <a href="admin_emergency.html">Emergency Desk</a>
+          <a class="active" href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Reports and Analytics</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search reports...">
+            <a class="button" href="admin_dashboard.html">← Dashboard</a>
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Hospital performance report</h2>
+            <p>Daily operational overview · 22 December 2026</p>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Report filters</h2>
+              <span class="pill">Preview</span>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="period">Reporting period</label>
+                <select id="period">
+                  <option>Today</option>
+                  <option>This week</option>
+                  <option>This month</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="department">Department</label>
+                <select id="department">
+                  <option>All departments</option>
+                  <option>Cardiology</option>
+                  <option>Pediatrics</option>
+                  <option>Neurology</option>
+                </select>
+              </div>
+            </div>
+            <div class="button-row">
+              <button class="primary" type="button">Update preview</button>
+              <button type="button">Print report</button>
+            </div>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat stat-appointments">
+              <strong>186</strong>
+              <span>Total appointments</span>
+              <small>Today</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-completion">
+              <strong>142</strong>
+              <span>Visits completed</span>
+              <small>76% completion</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-waiting">
+              <strong>18 min</strong>
+              <span>Average wait time</span>
+              <small>Across active queues</small>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Department summary</h2>
+              <span class="muted">Appointment volume by specialty</span>
+            </div>
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th>Department</th>
+                    <th class="num">Appointments</th>
+                    <th class="num">Completed</th>
+                    <th class="num">Waiting</th>
+                    <th class="num">Avg. wait</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Department"><strong>Cardiology</strong></td>
+                    <td class="num" data-label="Appointments">48</td>
+                    <td class="num" data-label="Completed">38</td>
+                    <td class="num" data-label="Waiting">10</td>
+                    <td class="num" data-label="Avg. wait">22 min</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Department"><strong>Pediatrics</strong></td>
+                    <td class="num" data-label="Appointments">42</td>
+                    <td class="num" data-label="Completed">34</td>
+                    <td class="num" data-label="Waiting">8</td>
+                    <td class="num" data-label="Avg. wait">16 min</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Department"><strong>Neurology</strong></td>
+                    <td class="num" data-label="Appointments">31</td>
+                    <td class="num" data-label="Completed">24</td>
+                    <td class="num" data-label="Waiting">7</td>
+                    <td class="num" data-label="Avg. wait">19 min</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Department"><strong>General Medicine</strong></td>
+                    <td class="num" data-label="Appointments">65</td>
+                    <td class="num" data-label="Completed">46</td>
+                    <td class="num" data-label="Waiting">19</td>
+                    <td class="num" data-label="Avg. wait">15 min</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Queue overview</h2>
+            </div>
+            <div class="info-grid">
+              <div class="info-box">
+                <span>Tokens generated</span>
+                <strong>198</strong>
+              </div>
+              <div class="info-box">
+                <span>Emergency visits</span>
+                <strong>03</strong>
+              </div>
+              <div class="info-box">
+                <span>Average consultation</span>
+                <strong>14 min</strong>
+              </div>
+              <div class="info-box">
+                <span>Active doctors</span>
+                <strong>24</strong>
+              </div>
+            </div>
+            <div class="button-row"><a class="button outline" href="admin_dashboard.html">Back to dashboard</a></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

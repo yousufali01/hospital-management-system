@@ -1,0 +1,163 @@
+<!-- File purpose: Patient live queue and early check-in request. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Queue Tracker | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/patient.css">
+  </head>
+  <body class="patient-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="patient_dashboard.html">U-CARE</a>
+        <span class="portal-tag">PATIENT PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="patient_dashboard.html">Dashboard</a>
+          <a href="patient_find_doctors.html">Find Doctors</a>
+          <a href="patient_my_appointments.html">My Appointments</a>
+          <a class="active" href="queue_tracker.html">Queue Tracker</a>
+          <a href="patient_profile.html">Medical Profile</a>
+          <a href="patient_notifications.html">Notifications</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="patient_profile.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Queue Tracker</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search anything...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <div class="notice" role="status">
+            <span class="badge urgent">Emergency</span>
+             An emergency case is being prioritized. Your wait may increase by about 10 minutes.
+          </div>
+          <!-- Live Queue Token Card -->
+          <section class="card queue-hero token-card">
+            <div class="queue-numbers">
+              <div class="queue-number">
+                <small class="orange">NOW SERVING</small>
+                <strong>A019</strong>
+                <span class="muted">Dr. Yousuf Ali · Cardiology</span>
+              </div>
+              <div class="queue-number yours">
+                <small class="muted">YOUR TOKEN</small>
+                <strong>A024</strong>
+                <span class="muted">5th in queue · 4 ahead</span>
+              </div>
+            </div>
+            <div class="progress-track"><span></span></div>
+            <div class="progress-labels">
+              <span>A019 now</span>
+              <strong class="progress-you">A024 you</strong>
+            </div>
+          </section>
+          <!-- Squeeze-In Early Check-in Controls -->
+          <section class="request-banner">
+            <div>
+              <span class="badge squeeze squeeze-in-badge">Squeeze-In request</span>
+              <h3>Need to be seen sooner?</h3>
+              <p>Ask the care team to consider an earlier slot. Approval depends on availability.</p>
+            </div>
+            <a class="button primary" href="#squeeze-request">Request early check-in</a>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Queue Order</h2>
+              <span class="pill">Updated just now</span>
+            </div>
+            <!-- Live Queue Order -->
+            <div class="queue-list">
+              <div class="queue-entry emergency">
+                <strong>E-001</strong>
+                <span>Emergency case</span>
+                <span class="badge urgent">Priority</span>
+              </div>
+              <div class="queue-entry">
+                <strong class="token">A019</strong>
+                <span>In consultation</span>
+                <span class="status calling">Now serving</span>
+              </div>
+              <div class="queue-entry">
+                <strong>A020</strong>
+                <span>Waiting</span>
+                <span class="muted">~5 min</span>
+              </div>
+              <div class="queue-entry">
+                <strong>A021</strong>
+                <span>Waiting</span>
+                <span class="muted">~10 min</span>
+              </div>
+              <div class="queue-entry">
+                <strong>A022</strong>
+                <span>Waiting</span>
+                <span class="muted">~15 min</span>
+              </div>
+              <div class="queue-entry you">
+                <strong>A024 · You</strong>
+                <span>Waiting · 4 ahead</span>
+                <span class="muted">~25 min</span>
+              </div>
+            </div>
+          </section>
+          <a href="../../live_display.html" class="button outline">Open full-screen live token board →</a>
+        </div>
+      </main>
+    </div>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal drawer" id="squeeze-request">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="queue_tracker.html" aria-label="Close">×</a>
+        <span class="badge early early-check-in-badge">Early check-in</span>
+        <h2>Request an earlier visit</h2>
+        <p class="muted">Tell the care team why you need to be considered for a squeeze-in slot. This request is not an emergency service.</p>
+        <!-- Form Fields & Actions -->
+        <form action="#request-submitted">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="reason">Reason for request</label>
+              <textarea id="reason" placeholder="Briefly describe your situation"></textarea>
+            </div>
+            <div class="field full">
+              <label for="availability">Available to come in</label>
+              <select id="availability">
+                <option>As soon as a slot is available</option>
+                <option>Within the next hour</option>
+                <option>Later today</option>
+              </select>
+            </div>
+          </div>
+          <div class="button-row">
+            <button class="primary" type="submit">Send request</button>
+            <a class="button" href="queue_tracker.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </section>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="request-submitted">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="queue_tracker.html" aria-label="Close">×</a>
+        <h2>Request prepared</h2>
+        <p class="muted">This front-end prototype does not send or store requests. For urgent symptoms, contact hospital staff directly.</p>
+        <a class="button primary" href="queue_tracker.html">Return to queue tracker</a>
+      </div>
+    </section>
+  </body>
+</html>

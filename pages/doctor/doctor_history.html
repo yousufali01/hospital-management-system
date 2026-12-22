@@ -1,0 +1,111 @@
+<!-- File purpose: Doctor completed appointment history. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Appointment History | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a class="active" href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Appointment History</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Completed visits</h2>
+            <p>Consultation records and patient follow-ups.</p>
+          </section>
+          <!-- Information Card -->
+          <section class="card filter-card">
+            <div class="form-grid">
+              <div class="field">
+                <label for="date-range">Date range</label>
+                <select id="date-range">
+                  <option>Last 30 days</option>
+                  <option>Last 90 days</option>
+                  <option>This year</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="search">Patient or token</label>
+                <input id="search" placeholder="Search history">
+              </div>
+            </div>
+            <div class="button-row"><button class="primary">Filter appointments</button></div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th scope="col">Date</th>
+                    <th scope="col">Patient</th>
+                    <th scope="col">Token</th>
+                    <th scope="col">Visit type</th>
+                    <th scope="col">Outcome</th>
+                    <th scope="col">Record</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Date">08 Dec 2026</td>
+                    <td data-label="Patient">Rahim Ahmed</td>
+                    <td class="token" data-label="Token">A041</td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Date">08 Dec 2026</td>
+                    <td data-label="Patient">Nusrat Jahan</td>
+                    <td class="token" data-label="Token">A040</td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Date">07 Dec 2026</td>
+                    <td data-label="Patient">Tanvir Hasan</td>
+                    <td class="token" data-label="Token">A036</td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Outcome"><span class="pill green">Completed</span></td>
+                    <td data-label="Record"><a href="doctor_consultation.html">View notes</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

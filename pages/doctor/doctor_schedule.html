@@ -1,0 +1,123 @@
+<!-- File purpose: Doctor clinic schedule. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Schedule | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a class="active" href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>My Schedule</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Clinic availability</h2>
+            <p>Review your consultation hours and upcoming sessions.</p>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>08</strong>
+              <span>Appointments today</span>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>09:00–13:00</strong>
+              <span>Morning session</span>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>Chamber 02</strong>
+              <span>UCare Main Hospital</span>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <h2>Weekly schedule</h2>
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Session</th>
+                    <th scope="col">Hours</th>
+                    <th scope="col">Location</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="today-row">
+                    <td data-label="Day">Monday</td>
+                    <td data-label="Session">Morning clinic</td>
+                    <td data-label="Hours">09:00 AM – 01:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill green">Today</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Day">Tuesday</td>
+                    <td data-label="Session">Evening clinic</td>
+                    <td data-label="Hours">03:00 PM – 07:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Day">Wednesday</td>
+                    <td data-label="Session">Morning clinic</td>
+                    <td data-label="Hours">09:00 AM – 01:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Day">Thursday</td>
+                    <td data-label="Session">Evening clinic</td>
+                    <td data-label="Hours">03:00 PM – 07:00 PM</td>
+                    <td data-label="Location">Chamber 02</td>
+                    <td data-label="Status"><span class="pill blue">Scheduled</span></td>
+                  </tr>
+                  <tr class="off-row">
+                    <td data-label="Day">Friday</td>
+                    <td data-label="Session">Unavailable</td>
+                    <td data-label="Hours">—</td>
+                    <td data-label="Location">—</td>
+                    <td data-label="Status"><span class="pill">Off</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="button-row"><a class="button outline" href="doctor_profile.html">Update profile &amp; availability</a></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!-- File purpose: Doctor notifications. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notifications | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a class="active" href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Notifications</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Clinic updates</h2>
+            <p>Queue activity, appointment changes and care-team alerts.</p>
+          </section>
+          <!-- Notification Cards -->
+          <section class="notification-list" aria-label="Notifications">
+              <article class="notification queue unread">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill orange">Queue</span>
+                  <strong>Squeeze-In request from Rahim Ahmed</strong>
+                  <small>Token A024 · Waiting for review</small>
+                </div>
+                <a href="doctor_queue.html">Review →</a>
+              </article>
+              <article class="notification urgent">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill red">Urgent</span>
+                  <strong>Emergency patient added to the queue</strong>
+                  <small>Token E-001 · Requires priority assessment</small>
+                </div>
+                <a href="doctor_queue.html">Open queue →</a>
+              </article>
+              <article class="notification schedule">
+                <span class="notification-icon" aria-hidden="true"></span>
+                <div class="notification-body">
+                  <span class="pill blue">Schedule</span>
+                  <strong>Clinic schedule reminder</strong>
+                  <small>Your Cardiology session starts at 9:00 AM.</small>
+                </div>
+                <small class="notification-time">Today</small>
+              </article>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

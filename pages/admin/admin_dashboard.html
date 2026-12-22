@@ -1,0 +1,162 @@
+<!-- File purpose: Hospital administration dashboard. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a class="active" href="admin_dashboard.html">Dashboard</a>
+          <a href="admin_doctors.html">Doctors</a>
+          <a href="admin_specialties.html">Specialties</a>
+          <a href="admin_token_settings.html">Token Settings</a>
+          <a href="admin_emergency.html">Emergency Desk</a>
+          <a href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Dashboard</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search doctors, patients...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Intro -->
+          <section class="welcome">
+            <div>
+              <h2>Hospital overview</h2>
+              <p>UCare Hospital Management · Monday, 22 December 2026</p>
+            </div>
+            <div class="welcome-actions">
+              <a class="button primary" href="admin_add_doctor.html">+ Add Doctor</a>
+              <a class="button" href="admin_report_preview.html">View reports</a>
+            </div>
+          </section>
+          <!-- Key Statistics -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat stat-doctors">
+              <strong>24</strong>
+              <span>Active doctors</span>
+              <small>Across 8 specialties</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-appointments">
+              <strong>186</strong>
+              <span>Today's appointments</span>
+              <small>142 completed · 44 remaining</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-waiting">
+              <strong>12</strong>
+              <span>Patients waiting</span>
+              <small>Across all departments</small>
+            </article>
+          </section>
+          <!-- Operational Statistics -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat stat-emergency">
+              <strong>03</strong>
+              <span>Emergency cases</span>
+              <small>Priority desk active</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-specialties">
+              <strong>08</strong>
+              <span>Specialties</span>
+              <small>All departments available</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-completion">
+              <strong>92%</strong>
+              <span>Queue completion</span>
+              <small>Today's service progress</small>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Hospital activity</h2>
+              <a href="admin_report_preview.html">View reports →</a>
+            </div>
+            <div class="info-grid">
+              <div class="info-box">
+                <span>Appointments today</span>
+                <strong>186 visits</strong>
+              </div>
+              <div class="info-box">
+                <span>Average wait</span>
+                <strong>18 minutes</strong>
+              </div>
+              <div class="info-box">
+                <span>Tokens served</span>
+                <strong>142 patients</strong>
+              </div>
+              <div class="info-box">
+                <span>Active chambers</span>
+                <strong>16 rooms</strong>
+              </div>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Quick management</h2>
+            </div>
+            <div class="grid actions-grid">
+              <a class="quick-link" href="admin_doctors.html">
+                <span>
+                  <strong>Manage Doctors</strong>
+                  <span>Review staff directory and availability</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="admin_add_doctor.html">
+                <span>
+                  <strong>Add a Doctor</strong>
+                  <span>Register a new provider</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="admin_emergency.html">
+                <span>
+                  <strong>Emergency Desk</strong>
+                  <span>Monitor urgent cases and queue priority</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="admin_token_settings.html">
+                <span>
+                  <strong>Token Settings</strong>
+                  <span>Manage generation rules and queue options</span>
+                </span>
+                <b>→</b>
+              </a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

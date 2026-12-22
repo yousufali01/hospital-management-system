@@ -1,0 +1,68 @@
+<!-- File purpose: U-Care sign-in page and portal shortcuts. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171717">
+    <title>Sign in | U-Care</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/auth.css">
+  </head>
+  <body class="auth-page">
+    <!-- Main Page Content -->
+    <main class="entry-page">
+      <!-- Brand Panel -->
+      <section class="entry-story">
+        <a class="entry-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">U-CARE<small>Your Health, Our Priority</small></span>
+        </a>
+        <div class="entry-copy">
+          <h1>
+            Your care,
+            <br>
+            all in
+            <em>one place.</em>
+          </h1>
+          <p>Sign in to manage appointments, follow your token and stay connected with your care team.</p>
+          <ul class="entry-benefits">
+            <li><span class="entry-icon" aria-hidden="true">▣</span>Appointments and visit history</li>
+            <li><span class="entry-icon" aria-hidden="true">◷</span>Queue updates in real time</li>
+            <li><span class="entry-icon" aria-hidden="true">▤</span>Your notes and prescriptions</li>
+          </ul>
+        </div>
+      </section>
+      <!-- Form Panel -->
+      <section class="entry-panel">
+        <div class="entry-card">
+          <h2>Sign in</h2>
+          <p>Access your UCare account.</p>
+          <!-- Form Fields & Actions -->
+          <form action="pages/patient/patient_dashboard.html">
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" type="email" autocomplete="username" required placeholder="you@example.com">
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" type="password" autocomplete="current-password" required placeholder="Enter your password">
+            </div>
+            <button class="button primary" type="submit">Sign in to Patient Portal</button>
+          </form>
+          <div class="entry-divider">Other portal access</div>
+          <div class="portal-shortcuts">
+            <a href="pages/patient/patient_dashboard.html">Patient</a>
+            <a href="pages/doctor/doctor_dashboard.html">Doctor</a>
+            <a href="pages/admin/admin_dashboard.html">Admin</a>
+          </div>
+          <p class="entry-note">Prototype access links open the selected portal directly; account authentication is not connected.</p>
+          <div class="entry-foot">
+            <p>New to UCare? <a href="register.html">Create an account</a></p>
+            <p><a href="index.html">← Back to home</a><span aria-hidden="true"> · </span><a href="live_display.html">Live Token Board</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

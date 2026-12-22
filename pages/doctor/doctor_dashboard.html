@@ -1,0 +1,155 @@
+<!-- File purpose: Doctor dashboard and queue summary. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Doctor Dashboard | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a class="active" href="doctor_dashboard.html">Dashboard</a>
+          <a href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="doctor_profile.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Dashboard</h1>
+          <div class="topbar-actions">
+            <input placeholder="Search patients..." aria-label="Search patients">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome welcome-hero">
+            <div>
+              <h2>Good morning, Dr. Yousuf</h2>
+              <p>Here is your clinic overview for today.</p>
+            </div>
+            <div class="welcome-actions">
+              <a class="button primary" href="doctor_queue.html">Open patient queue</a>
+              <a class="button outline" href="doctor_schedule.html">My schedule</a>
+            </div>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>06</strong>
+              <span>Today's patients</span>
+              <small>Across all visit types</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>04</strong>
+              <span>Waiting in queue</span>
+              <small>Next token A020</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>08</strong>
+              <span>Appointments</span>
+              <small>Today · Cardiology</small>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Current patient queue</h2>
+              <a href="doctor_queue.html">Manage queue →</a>
+            </div>
+            <div class="rows">
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">!</span>
+                  <span>
+                    Emergency case
+                    <br>
+                    <small>Token E-001 · Age 45</small>
+                  </span>
+                </div>
+                <span>09:48 AM</span>
+                <span class="pill red">Urgent</span>
+              </div>
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">AR</span>
+                  <span>
+                    Ayesha Rahman
+                    <br>
+                    <small>Token A019 · New visit</small>
+                  </span>
+                </div>
+                <span>In consultation</span>
+                <a class="button primary" href="doctor_consultation.html">Open</a>
+              </div>
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">TH</span>
+                  <span>
+                    Tanvir Hasan
+                    <br>
+                    <small>Token A020 · Follow-up</small>
+                  </span>
+                </div>
+                <span>Waiting</span>
+                <span class="pill orange">Next</span>
+              </div>
+            </div>
+          </section>
+          <!-- Squeeze-In Early Check-in Controls -->
+          <section class="request-banner">
+            <div>
+              <span class="badge squeeze squeeze-in-badge">Squeeze-In request</span>
+              <h3>One early check-in needs review</h3>
+              <p>Rahim Ahmed · Token A024</p>
+            </div>
+            <a class="button primary" href="doctor_queue.html">Review request</a>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <h2>Quick links</h2>
+            <div class="grid actions-grid">
+              <a class="quick-link" href="doctor_schedule.html">
+                <span>
+                  <strong>My Schedule</strong>
+                  <span>Review clinic hours and availability</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="doctor_history.html">
+                <span>
+                  <strong>Appointment History</strong>
+                  <span>Review completed visits</span>
+                </span>
+                <b>→</b>
+              </a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

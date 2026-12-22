@@ -1,0 +1,167 @@
+<!-- File purpose: Hospital specialties and departments. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Specialties | U-Care Admin</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a href="admin_dashboard.html">Dashboard</a>
+          <a href="admin_doctors.html">Doctors</a>
+          <a class="active" href="admin_specialties.html">Specialties</a>
+          <a href="admin_token_settings.html">Token Settings</a>
+          <a href="admin_emergency.html">Emergency Desk</a>
+          <a href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Specialties</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search doctors, patients...">
+            <a class="button outline" href="#add-specialty">+ Add Specialty</a>
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <div>
+              <h2>Departments and specialties</h2>
+              <p>Manage clinical services and the doctors assigned to each specialty.</p>
+            </div>
+            <span class="pill blue">4 departments</span>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid actions-grid">
+            <!-- Information Card -->
+            <article class="card">
+              <div class="section-heading">
+                <span class="specialty-icon spec-cardio" aria-hidden="true"></span>
+                <h2>Cardiology</h2>
+                <span class="pill green">Active</span>
+              </div>
+              <p class="muted">Heart and cardiovascular care</p>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Doctors</span>
+                  <strong>4</strong>
+                </div>
+                <div class="info-box">
+                  <span>Today's visits</span>
+                  <strong>48</strong>
+                </div>
+              </div>
+              <p><a href="admin_doctors.html">View doctors →</a></p>
+            </article>
+            <!-- Information Card -->
+            <article class="card">
+              <div class="section-heading">
+                <span class="specialty-icon spec-pediatrics" aria-hidden="true"></span>
+                <h2>Pediatrics</h2>
+                <span class="pill green">Active</span>
+              </div>
+              <p class="muted">Child and adolescent healthcare</p>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Doctors</span>
+                  <strong>5</strong>
+                </div>
+                <div class="info-box">
+                  <span>Today's visits</span>
+                  <strong>42</strong>
+                </div>
+              </div>
+              <p><a href="admin_doctors.html">View doctors →</a></p>
+            </article>
+            <!-- Information Card -->
+            <article class="card">
+              <div class="section-heading">
+                <span class="specialty-icon spec-neurology" aria-hidden="true"></span>
+                <h2>Neurology</h2>
+                <span class="pill green">Active</span>
+              </div>
+              <p class="muted">Brain, spine and nervous system</p>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Doctors</span>
+                  <strong>3</strong>
+                </div>
+                <div class="info-box">
+                  <span>Today's visits</span>
+                  <strong>31</strong>
+                </div>
+              </div>
+              <p><a href="admin_doctors.html">View doctors →</a></p>
+            </article>
+            <!-- Information Card -->
+            <article class="card">
+              <div class="section-heading">
+                <span class="specialty-icon spec-general" aria-hidden="true"></span>
+                <h2>General Medicine</h2>
+                <span class="pill green">Active</span>
+              </div>
+              <p class="muted">Primary and general healthcare</p>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Doctors</span>
+                  <strong>6</strong>
+                </div>
+                <div class="info-box">
+                  <span>Today's visits</span>
+                  <strong>65</strong>
+                </div>
+              </div>
+              <p><a href="admin_doctors.html">View doctors →</a></p>
+            </article>
+          </section>
+        </div>
+      </main>
+    </div>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="add-specialty">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="admin_specialties.html" aria-label="Close">×</a>
+        <span class="badge early">Department setup</span>
+        <h2>Add Specialty</h2>
+        <p>Create a clinical department so doctors and queues can be grouped under it.</p>
+        <!-- Form Fields & Actions -->
+        <form action="admin_specialties.html">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="specialty-name">Specialty name</label>
+              <input id="specialty-name" required placeholder="e.g. Dermatology">
+            </div>
+            <div class="field full">
+              <label for="description">Description</label>
+              <textarea id="description" placeholder="Brief description of this department"></textarea>
+            </div>
+          </div>
+          <div class="button-row">
+            <button class="primary" type="submit">Save specialty</button>
+            <a class="button" href="admin_specialties.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

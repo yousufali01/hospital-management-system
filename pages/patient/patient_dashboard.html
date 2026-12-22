@@ -1,0 +1,191 @@
+<!-- File purpose: Patient dashboard, appointments, and doctor notes. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | U-Care Patient Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/patient.css">
+  </head>
+  <body class="patient-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="patient_dashboard.html">U-CARE</a>
+        <span class="portal-tag">PATIENT PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a class="active" href="patient_dashboard.html">Dashboard</a>
+          <a href="patient_find_doctors.html">Find Doctors</a>
+          <a href="patient_my_appointments.html">My Appointments</a>
+          <a href="queue_tracker.html">Queue Tracker</a>
+          <a href="patient_profile.html">Medical Profile</a>
+          <a href="patient_notifications.html">Notifications</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="patient_profile.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Dashboard</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search anything...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome welcome-hero">
+            <div>
+              <h2>Good morning, Rahim!</h2>
+              <p>Here is your health and queue summary for today.</p>
+            </div>
+            <div class="welcome-actions">
+              <a class="button primary" href="patient_book_appointment.html">Book appointment</a>
+              <a class="button outline" href="queue_tracker.html">Track your token</a>
+            </div>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>A024</strong>
+              <span>Active Token</span>
+              <small>Cardiology · Dr. Yousuf Ali</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>25 min</strong>
+              <span>Estimated Wait</span>
+              <small>Updated live</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>02</strong>
+              <span>Upcoming Visits</span>
+              <small>This month</small>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Upcoming Appointments</h2>
+              <a href="patient_my_appointments.html">View all →</a>
+            </div>
+            <div class="rows">
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">YA</span>
+                  <span>
+                    Dr. Yousuf Ali
+                    <br>
+                    <small>Cardiology</small>
+                  </span>
+                </div>
+                <span>Today, 10:30 AM</span>
+                <span class="status">Confirmed</span>
+              </div>
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">NK</span>
+                  <span>
+                    Dr. Nadia Karim
+                    <br>
+                    <small>Pediatrics</small>
+                  </span>
+                </div>
+                <span>Fri, 12 Dec, 9:00 AM</span>
+                <span class="status pending">Pending</span>
+              </div>
+              <div class="row">
+                <div class="person">
+                  <span class="avatar">RA</span>
+                  <span>
+                    Dr. Rafiq Ahmed
+                    <br>
+                    <small>Neurology</small>
+                  </span>
+                </div>
+                <span>Mon, 15 Dec, 2:00 PM</span>
+                <span class="status">Confirmed</span>
+              </div>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Quick Actions</h2>
+            </div>
+            <div class="grid actions-grid">
+              <a class="quick-link" href="patient_find_doctors.html">
+                <span>
+                  <strong>Find a Doctor</strong>
+                  <span>Browse by specialty and availability</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="patient_my_appointments.html">
+                <span>
+                  <strong>My Appointments</strong>
+                  <span>View, reschedule or cancel visits</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="patient_book_appointment.html">
+                <span>
+                  <strong>Book Appointment</strong>
+                  <span>Choose your doctor and visit time</span>
+                </span>
+                <b>→</b>
+              </a>
+              <a class="quick-link" href="queue_tracker.html">
+                <span>
+                  <strong>Track your token</strong>
+                  <span>See the live queue and estimated wait</span>
+                </span>
+                <b>→</b>
+              </a>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Doctor's Notes &amp; Prescriptions</h2>
+              <span class="pill orange">Private medical record</span>
+            </div>
+            <!-- Doctor-to-Patient Prescription / Notes Box -->
+            <article class="card consultation-card prescription-box">
+              <div class="section-heading">
+                <h3>Cardiology consultation</h3>
+                <span class="pill green">Completed</span>
+              </div>
+              <div class="consultation-meta">
+                <span>Dr. Yousuf Ali</span>
+                <span>08 Dec 2026</span>
+                <span>Follow-up: 2 weeks</span>
+              </div>
+              <p>
+                <strong>Consultation notes</strong>
+                <br>
+                <span class="muted">Blood pressure stable. Continue monitoring symptoms and follow the prescribed course.</span>
+              </p>
+              <strong>Prescription</strong>
+              <ul class="prescription-list">
+                <li>Medication: As prescribed · Take after meals</li>
+                <li>Follow-up: Return in two weeks</li>
+              </ul>
+            </article>
+            <p class="muted">Your consultation notes and prescriptions are available here for future reference.</p>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

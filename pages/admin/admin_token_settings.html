@@ -1,0 +1,130 @@
+<!-- File purpose: Hospital token generation settings. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Token Settings | U-Care Admin</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a href="admin_dashboard.html">Dashboard</a>
+          <a href="admin_doctors.html">Doctors</a>
+          <a href="admin_specialties.html">Specialties</a>
+          <a class="active" href="admin_token_settings.html">Token Settings</a>
+          <a href="admin_emergency.html">Emergency Desk</a>
+          <a href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Token Settings</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search doctors, patients...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content content-form">
+          <!-- Page Intro -->
+          <section class="welcome">
+            <div>
+              <h2>Queue configuration</h2>
+              <p>Define how token numbers are issued and how the queue behaves throughout the day.</p>
+            </div>
+          </section>
+          <!-- Form Fields & Actions -->
+          <form action="admin_token_settings.html">
+            <!-- Information Card -->
+            <section class="card">
+              <h2>Token Generation Rules</h2>
+              <p class="card-lead">Prefixes and limits applied when new tokens are created for each doctor.</p>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="regular-prefix">Regular token prefix</label>
+                  <input id="regular-prefix" value="A">
+                </div>
+                <div class="field">
+                  <label for="emergency-prefix">Emergency token prefix</label>
+                  <input id="emergency-prefix" value="E">
+                </div>
+                <div class="field">
+                  <label for="daily-limit">Daily token limit per doctor</label>
+                  <input id="daily-limit" type="number" min="1" value="40">
+                </div>
+                <div class="field">
+                  <label for="avg-time">Avg. consultation time (min)</label>
+                  <input id="avg-time" type="number" min="1" value="6">
+                </div>
+              </div>
+            </section>
+            <!-- Information Card -->
+            <section class="card">
+              <h2>Queue behavior</h2>
+              <p class="card-lead">Control how the queue responds to late arrivals, emergencies and delays.</p>
+              <div class="rows">
+                <div class="row">
+                  <span>
+                    <strong>Auto-cancel inactive tokens</strong>
+                    <br>
+                    <small>Cancel a token when the patient does not check in.</small>
+                  </span>
+                  <label><input type="checkbox" checked aria-label="Auto-cancel inactive tokens"></label>
+                </div>
+                <div class="row">
+                  <span>
+                    <strong>Emergency priority</strong>
+                    <br>
+                    <small>Emergency tokens jump to the top of every queue.</small>
+                  </span>
+                  <label><input type="checkbox" checked aria-label="Emergency priority"></label>
+                </div>
+                <div class="row">
+                  <span>
+                    <strong>Notify patients on delay</strong>
+                    <br>
+                    <small>Alert patients when an emergency increases their wait.</small>
+                  </span>
+                  <label><input type="checkbox" checked aria-label="Notify patients on delay"></label>
+                </div>
+                <div class="row">
+                  <span>
+                    <strong>Allow same-day booking</strong>
+                    <br>
+                    <small>Patients can book until 1 hour before closing.</small>
+                  </span>
+                  <label><input type="checkbox" aria-label="Allow same-day booking"></label>
+                </div>
+              </div>
+              <div class="form-grid settings-extra-fields">
+                <div class="field">
+                  <label for="cancel-minutes">Auto-cancel after (minutes)</label>
+                  <input id="cancel-minutes" type="number" min="1" value="15">
+                </div>
+              </div>
+              <div class="button-row">
+                <button class="primary" type="submit">Save Settings</button>
+                <a class="button" href="admin_dashboard.html">Cancel</a>
+              </div>
+            </section>
+          </form>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

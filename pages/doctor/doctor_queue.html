@@ -1,0 +1,220 @@
+<!-- File purpose: Doctor patient queue and squeeze-in review. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Patient Queue | U-Care Doctor Portal</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/doctor.css">
+  </head>
+  <body class="doctor-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="doctor_dashboard.html">U-CARE</a>
+        <span class="portal-tag">DOCTOR PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="doctor_dashboard.html">Dashboard</a>
+          <a class="active" href="doctor_queue.html">Patient Queue</a>
+          <a href="doctor_consultation.html">Consultation</a>
+          <a href="doctor_history.html">Appointment History</a>
+          <a href="doctor_schedule.html">My Schedule</a>
+          <a href="doctor_notifications.html">Notifications</a>
+          <a href="doctor_profile.html">My Profile</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="doctor_profile.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Patient Queue</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search patient" placeholder="Search patient or token...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="doctor_profile.html"><span class="avatar" aria-hidden="true">YA</span><span>Dr. Yousuf Ali</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Today's patient queue</h2>
+            <p>Cardiology · Chamber 02 · Monday, 22 December</p>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid stats">
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>06</strong>
+              <span>Patients today</span>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>04</strong>
+              <span>Waiting</span>
+            </article>
+            <!-- Information Card -->
+            <article class="stat">
+              <strong>A019</strong>
+              <span>Now serving</span>
+            </article>
+          </section>
+          <div class="button-row queue-filters">
+            <a class="button primary" href="doctor_queue.html">All (6)</a>
+            <a class="button" href="doctor_queue.html">Waiting (4)</a>
+            <a class="button" href="doctor_queue.html">Emergency (1)</a>
+            <a class="button" href="doctor_queue.html">Skipped (0)</a>
+          </div>
+          <!-- Squeeze-In Early Check-in Controls -->
+          <section class="request-banner">
+            <div>
+              <span class="badge squeeze squeeze-in-badge">Squeeze-In request · A024</span>
+              <h3>Rahim Ahmed requests an earlier check-in</h3>
+              <p>Reason: symptoms have become more uncomfortable · Requested 10:02 AM</p>
+            </div>
+            <div class="button-row">
+              <a class="button primary" href="#approve-a024">Review &amp; approve</a>
+              <a class="button outline" href="#move-a024">Move up</a>
+            </div>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Queue</h2>
+              <span class="pill blue">6 patients</span>
+            </div>
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th scope="col">Token</th>
+                    <th scope="col">Patient</th>
+                    <th scope="col">Visit type</th>
+                    <th scope="col">Waiting since</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="emergency-row">
+                    <td class="token" data-label="Token">E-001</td>
+                    <td data-label="Patient">
+                      <strong>Unknown male, 45</strong>
+                      <br>
+                      <span class="badge urgent">Urgent</span>
+                    </td>
+                    <td data-label="Visit type">Emergency</td>
+                    <td data-label="Waiting since">09:48 AM</td>
+                    <td data-label="Status"><span class="pill red">Emergency</span></td>
+                    <td data-label="Action"><a class="button outline" href="doctor_consultation.html">Open</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">A019</td>
+                    <td data-label="Patient">
+                      <strong>Ayesha Rahman</strong>
+                      <br>
+                      <span class="badge">New visit</span>
+                    </td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Waiting since">09:00 AM</td>
+                    <td data-label="Status"><span class="pill blue">In consultation</span></td>
+                    <td data-label="Action"><a class="button primary" href="doctor_consultation.html">Consult</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">A020</td>
+                    <td data-label="Patient"><strong>Tanvir Hasan</strong></td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Waiting since">09:12 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button" href="#move-a020">Move up</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">A021</td>
+                    <td data-label="Patient"><strong>Nusrat Jahan</strong></td>
+                    <td data-label="Visit type">New visit</td>
+                    <td data-label="Waiting since">09:25 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button" href="#move-a021">Move up</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">A024</td>
+                    <td data-label="Patient">
+                      <strong>Rahim Ahmed</strong>
+                      <br>
+                      <span class="badge early early-check-in-badge">Early check-in</span>
+                    </td>
+                    <td data-label="Visit type">Follow-up</td>
+                    <td data-label="Waiting since">10:02 AM</td>
+                    <td data-label="Status"><span class="pill orange">Waiting</span></td>
+                    <td data-label="Action"><a class="button primary" href="doctor_consultation.html">Open patient</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="approve-a024">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="doctor_queue.html">×</a>
+        <span class="badge squeeze squeeze-in-badge">Squeeze-In review</span>
+        <h2>Approve early check-in?</h2>
+        <p>Rahim Ahmed · Token A024</p>
+        <p class="muted">Approving moves this patient ahead of the current waiting line. Confirm only if the schedule allows.</p>
+        <div class="button-row">
+          <a class="button primary" href="doctor_consultation.html">Approve &amp; open consultation</a>
+          <a class="button" href="doctor_queue.html">Keep in queue</a>
+        </div>
+      </div>
+    </section>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="move-a024">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="doctor_queue.html">×</a>
+        <h2>Move patient up</h2>
+        <p>Confirm moving token A024 higher in the waiting queue.</p>
+        <div class="button-row">
+          <a class="button primary" href="doctor_queue.html">Confirm move</a>
+          <a class="button" href="doctor_queue.html">Cancel</a>
+        </div>
+      </div>
+    </section>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="move-a020">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="doctor_queue.html">×</a>
+        <h2>Move Tanvir Hasan up?</h2>
+        <p>Token A020 · Follow-up visit</p>
+        <div class="button-row">
+          <a class="button primary" href="doctor_queue.html">Confirm move</a>
+          <a class="button" href="doctor_queue.html">Cancel</a>
+        </div>
+      </div>
+    </section>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="move-a021">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="doctor_queue.html">×</a>
+        <h2>Move Nusrat Jahan up?</h2>
+        <p>Token A021 · New visit</p>
+        <div class="button-row">
+          <a class="button primary" href="doctor_queue.html">Confirm move</a>
+          <a class="button" href="doctor_queue.html">Cancel</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

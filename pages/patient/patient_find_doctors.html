@@ -1,0 +1,132 @@
+<!-- File purpose: Patient doctor directory. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find Doctors | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/patient.css">
+  </head>
+  <body class="patient-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="patient_dashboard.html">U-CARE</a>
+        <span class="portal-tag">PATIENT PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="patient_dashboard.html">Dashboard</a>
+          <a class="active" href="patient_find_doctors.html">Find Doctors</a>
+          <a href="patient_book_appointment.html">Book Appointment</a>
+          <a href="patient_my_appointments.html">My Appointments</a>
+          <a href="queue_tracker.html">Queue Tracker</a>
+          <a href="patient_profile.html">Medical Profile</a>
+          <a href="patient_notifications.html">Notifications</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Find Doctors</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search doctors" placeholder="Search doctors...">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Find the right care for you</h2>
+            <p>Browse our specialists and choose a time that works for you.</p>
+          </section>
+          <!-- Information Card -->
+          <section class="card search-card">
+            <div class="form-grid">
+              <div class="field">
+                <label for="query">Doctor or specialty</label>
+                <input id="query" placeholder="e.g. Cardiology">
+              </div>
+              <div class="field">
+                <label for="department">Department</label>
+                <select id="department">
+                  <option>All specialties</option>
+                  <option>Cardiology</option>
+                  <option>Pediatrics</option>
+                  <option>Neurology</option>
+                </select>
+              </div>
+            </div>
+            <div class="button-row"><button class="primary" type="button">Search doctors</button></div>
+          </section>
+          <!-- Page Content Section -->
+          <section class="grid doctor-grid">
+            <!-- Information Card -->
+            <article class="card doctor-card">
+              <div class="person">
+                <span class="avatar">YA</span>
+                <span>
+                  Dr. Yousuf Ali
+                  <br>
+                  <small>Cardiology · 12 years experience</small>
+                </span>
+              </div>
+              <p class="muted">Consultant Cardiologist · UCare Main Hospital</p>
+              <p>
+                <span class="pill green">Available today</span>
+                <span class="pill">4.8 ★</span>
+              </p>
+              <div class="button-row">
+                <a class="button primary" href="patient_book_appointment.html">Book appointment</a>
+                <a class="button outline" href="patient_profile.html">View profile</a>
+              </div>
+            </article>
+            <!-- Information Card -->
+            <article class="card doctor-card">
+              <div class="person">
+                <span class="avatar">NK</span>
+                <span>
+                  Dr. Nadia Karim
+                  <br>
+                  <small>Pediatrics · 9 years experience</small>
+                </span>
+              </div>
+              <p class="muted">Senior Pediatrician · UCare Main Hospital</p>
+              <p>
+                <span class="pill orange">Next available: Fri</span>
+                <span class="pill">4.9 ★</span>
+              </p>
+              <div class="button-row">
+                <a class="button primary" href="patient_book_appointment.html">Book appointment</a>
+                <a class="button outline" href="patient_profile.html">View profile</a>
+              </div>
+            </article>
+            <!-- Information Card -->
+            <article class="card doctor-card">
+              <div class="person">
+                <span class="avatar">RA</span>
+                <span>
+                  Dr. Rafiq Ahmed
+                  <br>
+                  <small>Neurology · 15 years experience</small>
+                </span>
+              </div>
+              <p class="muted">Neurology Specialist · UCare Main Hospital</p>
+              <p>
+                <span class="pill green">Available tomorrow</span>
+                <span class="pill">4.7 ★</span>
+              </p>
+              <div class="button-row">
+                <a class="button primary" href="patient_book_appointment.html">Book appointment</a>
+                <a class="button outline" href="patient_profile.html">View profile</a>
+              </div>
+            </article>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

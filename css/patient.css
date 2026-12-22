@@ -1,0 +1,424 @@
+/* File purpose: Patient portal accent color and patient-only components (queue tracker, consultation notes, token confirmation, drawer).
+   Shared cards, forms, tables, badges, and modals live in base.css. */
+
+/* Department Accent Color */
+.patient-portal {
+  --accent: #0e8178;
+  --accent-soft: #e4f4f2;
+  --accent-dark: #09635d;
+}
+
+/* Patient-specific badge and banner colors */
+.patient-portal .badge.squeeze,
+.patient-portal .squeeze-in-badge {
+  background: #e5f4ed;
+  color: #226746;
+}
+
+.patient-portal .badge.early,
+.patient-portal .early-check-in-badge {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.patient-portal .request-banner {
+  border-color: #d5ece8;
+  background: #f0faf8;
+}
+
+/* Consultation Notes & Prescriptions */
+.consultation-card {
+  border-left: 4px solid var(--accent);
+}
+
+.consultation-card + .consultation-card {
+  margin-top: var(--space-3);
+}
+
+.consultation-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px var(--space-6);
+  margin: var(--space-2) 0 var(--space-4);
+  color: var(--muted);
+  font-size: var(--text-base);
+}
+
+.prescription-list {
+  margin: 10px 0 0;
+  padding-left: var(--space-5);
+  line-height: 1.8;
+}
+
+/* Queue Tracker & Token Confirmation */
+.token-card,
+.queue-hero {
+  padding: 34px;
+}
+
+.queue-numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.queue-number small {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.queue-number strong {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(58px, 8vw, 94px);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.queue-number small.orange {
+  color: var(--accent);
+}
+
+.queue-number.yours strong {
+  color: var(--ink);
+}
+
+.progress-track {
+  height: 12px;
+  margin: 30px 0 var(--space-3);
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: #e6eaef;
+}
+
+.progress-track span {
+  display: block;
+  width: 64%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width 400ms ease;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.progress-you {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.queue-list {
+  display: grid;
+  gap: 10px;
+}
+
+.queue-entry {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  padding: 15px var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  transition: border-color var(--ease), box-shadow var(--ease);
+}
+
+.queue-entry:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.queue-entry.emergency {
+  border-color: #f3d0d2;
+  background: #fff0f0;
+  color: var(--red-dark);
+}
+
+.token-confirmation-card {
+  max-width: 760px;
+  margin: 50px auto;
+  padding: 46px;
+  text-align: center;
+}
+
+.confirmation-number {
+  margin: var(--space-7) 0;
+}
+
+.confirmation-details {
+  text-align: left;
+}
+
+/* ==========================================================================
+   Patient shell: icon mappings (icon mechanics live in base.css)
+   ========================================================================== */
+.side-nav a[href="patient_dashboard.html"] { --icon: var(--i-home); }
+.side-nav a[href="patient_find_doctors.html"] { --icon: var(--i-search); }
+.side-nav a[href="patient_my_appointments.html"] { --icon: var(--i-calendar); }
+.side-nav a[href="queue_tracker.html"] { --icon: var(--i-clock); }
+.side-nav a[href="patient_profile.html"] { --icon: var(--i-user); }
+.side-nav a[href="patient_notifications.html"] { --icon: var(--i-bell); }
+
+.stats .stat:nth-child(1) { --icon: var(--i-ticket); }
+.stats .stat:nth-child(2) { --icon: var(--i-clock); }
+.stats .stat:nth-child(3) { --icon: var(--i-calendar); }
+
+.consultation-card {
+  background: var(--soft);
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   Find doctors: profile cards
+   ========================================================================== */
+.doctor-grid {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.doctor-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: 0;
+  transition: border-color var(--ease), box-shadow var(--ease), transform var(--ease);
+}
+
+.doctor-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.doctor-card p {
+  margin: 0;
+}
+
+.doctor-card p:has(.pill) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.doctor-card .person {
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line);
+  font-size: var(--text-lg);
+}
+
+.doctor-card .avatar {
+  width: 60px;
+  height: 60px;
+  flex-basis: 60px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: var(--text-lg);
+}
+
+.doctor-card:nth-child(3n+2) .avatar {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.doctor-card:nth-child(3n) .avatar {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.doctor-card .person small {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.doctor-card .button-row {
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.doctor-card .button-row .button {
+  flex: 1 1 auto;
+}
+
+/* ==========================================================================
+   Booking form
+   ========================================================================== */
+.form-card {
+  max-width: 920px;
+}
+
+.form-section + .form-section {
+  margin-top: var(--space-6);
+}
+
+.form-section legend {
+  float: left;
+  width: 100%;
+  margin-bottom: var(--space-4);
+  padding: 0 0 var(--space-2);
+  border-bottom: 1px solid var(--line);
+  color: var(--accent-dark);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.form-section legend + * {
+  clear: both;
+}
+
+/* ==========================================================================
+   Appointment tables
+   ========================================================================== */
+.appointment-table td {
+  padding-block: var(--space-4);
+}
+
+.appointment-table .person {
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Queue tracker
+   ========================================================================== */
+.patient-portal .notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  border-left: 4px solid var(--red);
+}
+
+.queue-hero .queue-numbers {
+  gap: var(--space-5);
+}
+
+.queue-hero .queue-number {
+  padding: var(--space-6) 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--soft);
+}
+
+.queue-hero .queue-number.yours {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+  background: var(--accent-soft);
+}
+
+.queue-hero .queue-number.yours strong {
+  color: var(--accent-dark);
+}
+
+.progress-track {
+  height: 14px;
+  margin-top: var(--space-7);
+}
+
+.progress-track span {
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 65%, #ffffff));
+}
+
+.queue-entry strong {
+  font-size: var(--text-md);
+}
+
+.queue-entry:has(.status.calling) {
+  border-color: color-mix(in srgb, var(--green) 40%, var(--line));
+  background: var(--green-soft);
+}
+
+.queue-entry.you {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: var(--ring);
+}
+
+.queue-entry.you strong {
+  color: var(--accent-dark);
+}
+
+/* ==========================================================================
+   Token confirmation
+   ========================================================================== */
+.token-confirmation-card::before {
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto var(--space-5);
+  border-radius: 50%;
+  background: var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2325804d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 38px no-repeat;
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--green) 10%, transparent);
+  content: "";
+}
+
+.token-confirmation-card h2 {
+  font-size: var(--text-2xl);
+}
+
+.token-confirmation-card .confirmation-number {
+  max-width: 360px;
+  margin: var(--space-6) auto;
+  padding: var(--space-6);
+  border: 2px dashed var(--line-strong);
+  border-radius: var(--radius-xl);
+  background: var(--soft);
+}
+
+.token-confirmation-card .confirmation-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Slide-Out Drawer (built on the shared modal) */
+.drawer {
+  justify-content: flex-end;
+  padding: 0;
+}
+
+.drawer .modal-panel {
+  width: min(520px, 100%);
+  height: 100%;
+  max-height: none;
+  margin-left: auto;
+  border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+}
+
+@media (max-width: 640px) {
+  .token-confirmation-card {
+    margin: var(--space-6) auto;
+    padding: var(--space-6) 18px;
+  }
+
+  .row > :nth-child(2) {
+    grid-column: 1;
+  }
+
+  .row > :nth-child(3) {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .queue-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .queue-entry {
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+
+  .queue-entry > :last-child {
+    grid-column: 2;
+  }
+
+  .token-card,
+  .queue-hero {
+    padding: var(--space-5);
+  }
+}

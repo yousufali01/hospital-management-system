@@ -1,0 +1,136 @@
+<!-- File purpose: Patient medical profile. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Medical Profile | U-Care</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/patient.css">
+  </head>
+  <body class="patient-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="patient_dashboard.html">U-CARE</a>
+        <span class="portal-tag">PATIENT PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav">
+          <a href="patient_dashboard.html">Dashboard</a>
+          <a href="patient_find_doctors.html">Find Doctors</a>
+          <a href="patient_my_appointments.html">My Appointments</a>
+          <a href="queue_tracker.html">Queue Tracker</a>
+          <a class="active" href="patient_profile.html">Medical Profile</a>
+          <a href="patient_notifications.html">Notifications</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Medical Profile</h1>
+          <div class="topbar-actions">
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="patient_profile.html"><span class="avatar" aria-hidden="true">RA</span><span>Rahim Ahmed</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Your health profile</h2>
+            <p>Keep your personal and medical information up to date.</p>
+          </section>
+          <!-- Profile Summary -->
+          <section class="card profile-header">
+            <div class="person">
+              <span class="avatar">RA</span>
+              <span>
+                Rahim Ahmed
+                <br>
+                <small>Patient ID: UC-20418</small>
+              </span>
+            </div>
+            <a class="button outline" href="#edit-profile">Edit profile</a>
+          </section>
+          <div class="profile-layout">
+            <!-- Information Card -->
+            <section class="card">
+              <h2 class="profile-section-title">Personal information</h2>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Date of birth</span>
+                  <strong>14 May 1991</strong>
+                </div>
+                <div class="info-box">
+                  <span>Gender</span>
+                  <strong>Male</strong>
+                </div>
+                <div class="info-box">
+                  <span>Phone</span>
+                  <strong>+880 1700 000 000</strong>
+                </div>
+                <div class="info-box">
+                  <span>Email</span>
+                  <strong>rahim@example.com</strong>
+                </div>
+              </div>
+            </section>
+            <!-- Information Card -->
+            <section class="card">
+              <h2 class="profile-section-title">Medical information</h2>
+              <div class="info-grid">
+                <div class="info-box">
+                  <span>Blood group</span>
+                  <strong>B+</strong>
+                </div>
+                <div class="info-box">
+                  <span>Allergies</span>
+                  <strong>Penicillin</strong>
+                </div>
+                <div class="info-box">
+                  <span>Current medications</span>
+                  <strong>None reported</strong>
+                </div>
+                <div class="info-box">
+                  <span>Conditions</span>
+                  <strong>None reported</strong>
+                </div>
+              </div>
+              <p><a href="patient_dashboard.html">View doctor's notes and prescriptions →</a></p>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="edit-profile">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="patient_profile.html">×</a>
+        <h2>Edit profile</h2>
+        <!-- Form Fields & Actions -->
+        <form action="patient_profile.html">
+          <div class="form-grid">
+            <div class="field">
+              <label for="pname">Full name</label>
+              <input id="pname" value="Rahim Ahmed">
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" value="+880 1700 000 000">
+            </div>
+            <div class="field full">
+              <label for="allergy">Allergies</label>
+              <input id="allergy" value="Penicillin">
+            </div>
+          </div>
+          <div class="button-row">
+            <button class="primary">Save changes</button>
+            <a class="button" href="patient_profile.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

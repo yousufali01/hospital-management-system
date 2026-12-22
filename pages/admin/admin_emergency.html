@@ -1,0 +1,178 @@
+<!-- File purpose: Hospital emergency and queue-priority desk. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Emergency Desk | U-Care Admin</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+  </head>
+  <body class="admin-portal">
+    <div class="app-shell">
+      <!-- Left Sidebar Navigation -->
+      <aside class="sidebar">
+        <a class="brand" href="admin_dashboard.html">U-CARE</a>
+        <span class="portal-tag">ADMIN PORTAL</span>
+        <!-- Portal Navigation Links -->
+        <nav class="side-nav" aria-label="Admin navigation">
+          <a href="admin_dashboard.html">Dashboard</a>
+          <a href="admin_doctors.html">Doctors</a>
+          <a href="admin_specialties.html">Specialties</a>
+          <a href="admin_token_settings.html">Token Settings</a>
+          <a class="active" href="admin_emergency.html">Emergency Desk</a>
+          <a href="admin_report_preview.html">Reports and Analytics</a>
+          <a class="live-link" href="../../live_display.html">▣ Live Token Display</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a href="admin_token_settings.html">Settings</a>
+          <a href="../../login.html">Logout</a>
+        </div>
+      </aside>
+      <!-- Main Page Content -->
+      <main class="main">
+        <!-- Page Header & Navigation -->
+        <header class="topbar">
+          <h1>Emergency Desk</h1>
+          <div class="topbar-actions">
+            <input aria-label="Search" placeholder="Search tokens, patients...">
+            <a class="button danger" href="#priority-override">Priority controls</a>
+            <a class="live-top" href="../../live_display.html">LIVE TOKEN DISPLAY ↗</a>
+            <a class="user-chip" href="admin_token_settings.html"><span class="avatar" aria-hidden="true">AD</span><span>Admin</span></a>
+          </div>
+        </header>
+        <div class="content">
+          <!-- Page Content Section -->
+          <section class="welcome">
+            <h2>Emergency and priority queue</h2>
+            <p>Monitor urgent arrivals and coordinate queue overrides with the care team.</p>
+          </section>
+          <div class="notice"><span class="badge urgent">Priority response</span> Emergency tokens are prioritized according to hospital policy.</div>
+          <!-- Page Content Section -->
+          <section class="grid stats spaced-section">
+            <!-- Information Card -->
+            <article class="stat stat-emergency">
+              <strong>03</strong>
+              <span>Open emergency cases</span>
+              <small>Requires triage review</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-waiting">
+              <strong>01</strong>
+              <span>Awaiting chamber</span>
+              <small>Emergency token E-001</small>
+            </article>
+            <!-- Information Card -->
+            <article class="stat stat-resolved">
+              <strong>02</strong>
+              <span>Resolved today</span>
+              <small>Completed assessments</small>
+            </article>
+          </section>
+          <!-- Information Card -->
+          <section class="card">
+            <div class="section-heading">
+              <h2>Active cases</h2>
+              <a class="button outline" href="../../live_display.html">View live token board</a>
+            </div>
+            <div class="table-wrap">
+              <!-- Patient, Doctor, or Token Details Table -->
+              <table class="table-stack">
+                <thead>
+                  <tr>
+                    <th>Token</th>
+                    <th>Patient / arrival</th>
+                    <th>Assigned doctor</th>
+                    <th>Chamber</th>
+                    <th>Priority</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="emergency-row">
+                    <td class="token" data-label="Token">E-001</td>
+                    <td data-label="Patient / arrival">
+                      <strong>Unknown male, 45</strong>
+                      <br>
+                      <small>Arrived 09:48 AM</small>
+                    </td>
+                    <td data-label="Assigned doctor">Dr. Yousuf Ali</td>
+                    <td data-label="Chamber">Chamber 02</td>
+                    <td data-label="Priority"><span class="pill red">Emergency</span></td>
+                    <td data-label="Action"><a class="button primary" href="../doctor/doctor_queue.html">Open queue</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">E-002</td>
+                    <td data-label="Patient / arrival">
+                      <strong>Patient UC-19341</strong>
+                      <br>
+                      <small>Arrived 10:16 AM</small>
+                    </td>
+                    <td data-label="Assigned doctor">Dr. Nadia Karim</td>
+                    <td data-label="Chamber">Chamber 04</td>
+                    <td data-label="Priority"><span class="pill orange">Urgent</span></td>
+                    <td data-label="Action"><a class="button outline" href="../doctor/doctor_queue.html">Open queue</a></td>
+                  </tr>
+                  <tr>
+                    <td class="token" data-label="Token">E-003</td>
+                    <td data-label="Patient / arrival">
+                      <strong>Patient UC-17802</strong>
+                      <br>
+                      <small>Arrived 10:24 AM</small>
+                    </td>
+                    <td data-label="Assigned doctor">Unassigned</td>
+                    <td data-label="Chamber">Emergency bay</td>
+                    <td data-label="Priority"><span class="pill red">Needs assignment</span></td>
+                    <td data-label="Action"><a class="button outline" href="admin_doctors.html">Assign doctor</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <!-- Squeeze-In Early Check-in Controls -->
+          <section class="request-banner">
+            <div>
+              <span class="badge squeeze squeeze-in-badge">Squeeze-In request · A024</span>
+              <h3>Rahim Ahmed · early check-in request</h3>
+              <p>Doctor review pending. Admin override is available for authorized staff.</p>
+            </div>
+            <div class="button-row">
+              <a class="button primary" href="../doctor/doctor_queue.html#approve-a024">Review with doctor</a>
+              <a class="button outline" href="#priority-override">Priority override</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <!-- CSS-Only Modal or Drawer -->
+    <section class="modal" id="priority-override">
+      <!-- Modal Content -->
+      <div class="modal-panel">
+        <a class="modal-close" href="admin_emergency.html" aria-label="Close">×</a>
+        <span class="badge squeeze squeeze-in-badge">Authorized staff</span>
+        <h2>Queue priority override</h2>
+        <p class="muted">Use only when clinically appropriate and in coordination with the treating doctor.</p>
+        <!-- Form Fields & Actions -->
+        <form action="../doctor/doctor_queue.html">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="token">Patient token</label>
+              <select id="token">
+                <option>A024 · Rahim Ahmed · Squeeze-In request</option>
+                <option>A020 · Tanvir Hasan</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="reason">Override reason</label>
+              <textarea id="reason" required placeholder="Document the reason for changing queue priority"></textarea>
+            </div>
+          </div>
+          <div class="button-row">
+            <button class="primary" type="submit">Continue to doctor queue</button>
+            <a class="button" href="admin_emergency.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

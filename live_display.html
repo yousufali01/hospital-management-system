@@ -1,0 +1,124 @@
+<!-- File purpose: U-Care airport-style live token display board. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07131f">
+    <title>Live Token Display | U-Care Hospital</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/live_display.css">
+  </head>
+  <body class="live-display-page">
+    <!-- Main Page Content -->
+    <main class="display-board">
+      <!-- Page Header & Navigation -->
+      <header class="board-header">
+        <div class="board-brand-wrap">
+          <span class="board-mark" aria-hidden="true"></span>
+          <div>
+            <a class="board-brand" href="pages/patient/patient_dashboard.html">U-CARE</a>
+            <span class="board-brand-sub">Hospital Queue Board</span>
+          </div>
+        </div>
+        <h1>LIVE TOKEN DISPLAY</h1>
+        <div class="board-clock">MON · 22 DEC 2026</div>
+      </header>
+      <!-- Live Token Call & Room Details -->
+      <section class="board-feature">
+        <div class="feature-main">
+          <span class="now">CALLING NOW</span>
+          <strong><span class="feature-token">A019</span> <span class="board-arrow">→</span> <span class="feature-room">CHAMBER 02</span></strong>
+          <span class="feature-doctor">Dr. Yousuf Ali · Cardiology</span>
+        </div>
+        <span class="board-status calling">PLEASE PROCEED</span>
+      </section>
+      <!-- Page Content Section -->
+      <section class="board-table">
+        <div class="board-table-head">
+          <h2>Patient Queue</h2>
+          <div class="board-legend" aria-label="Queue status legend">
+            <span class="legend-item calling">Calling</span>
+            <span class="legend-item waiting">Waiting</span>
+            <span class="legend-item completed">Completed</span>
+          </div>
+        </div>
+        <div class="board-table-scroll">
+          <!-- Patient, Doctor, or Token Details Table -->
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Token No.</th>
+                <th scope="col">Patient Name</th>
+                <th scope="col">Doctor</th>
+                <th scope="col">Room / Chamber</th>
+                <th scope="col">Status</th>
+                <th scope="col">ETA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="calling-row">
+                <td><strong>A019</strong></td>
+                <td>Ayesha Rahman</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status calling">CALLING NOW</span></td>
+                <td>Proceed now</td>
+              </tr>
+              <tr>
+                <td><strong>A020</strong></td>
+                <td>Tanvir Hasan</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status waiting">WAITING</span></td>
+                <td>~5 min</td>
+              </tr>
+              <tr>
+                <td><strong>A021</strong></td>
+                <td>Nusrat Jahan</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status waiting">WAITING</span></td>
+                <td>~10 min</td>
+              </tr>
+              <tr>
+                <td><strong>A022</strong></td>
+                <td>Samiul Islam</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status waiting">WAITING</span></td>
+                <td>~15 min</td>
+              </tr>
+              <tr>
+                <td><strong>A024</strong></td>
+                <td>Rahim Ahmed</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status waiting">WAITING</span></td>
+                <td>~25 min</td>
+              </tr>
+              <tr class="completed-row">
+                <td><strong>A018</strong></td>
+                <td>Mehedi Hasan</td>
+                <td>Dr. Yousuf Ali</td>
+                <td>Chamber 02</td>
+                <td><span class="board-status completed">COMPLETED</span></td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <!-- Page Footer & Navigation -->
+      <footer class="board-footer">
+        <span>Please keep your token ready and proceed when called.</span>
+        <span>Queue information is indicative and may change.</span>
+      </footer>
+      <!-- Portal Navigation Links -->
+      <nav class="board-navigation" aria-label="Portal shortcuts">
+        <a class="live-top" href="pages/patient/patient_dashboard.html">PATIENT PORTAL</a>
+        <a class="live-top" href="pages/doctor/doctor_dashboard.html">DOCTOR PORTAL</a>
+      </nav>
+    </main>
+  </body>
+</html>
